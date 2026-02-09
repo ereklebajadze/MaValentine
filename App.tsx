@@ -38,7 +38,7 @@ const App: React.FC = () => {
             
             <div className="space-y-1 sm:space-y-2 mb-8 sm:mb-12">
               <h1 className="text-5xl sm:text-7xl font-romantic text-rose-600 drop-shadow-sm">
-                მარიაამ,
+                შორენა,
               </h1>
               <h2 className="text-2xl sm:text-3xl font-romantic text-rose-500 font-bold px-2 leading-tight">
                 იქნები ჩემი ვალენტინა?
